@@ -40,6 +40,6 @@ Diagramme qui représente les fonctionnalités d'un point de vue utilisateur. Ac
 
 **5 - Qu'est ce que l'analyse des données ?**
 Étudier les données : 
-- Schéma conceptuel : MCD, Règle métier 
-- Logique
-- Physique
+- Schéma conceptuel : MCD => entités/associations => point de vue métier 
+- Logique : Schéma relationnel => tables/clé étrangères
+- Physique : Scripts SQL
