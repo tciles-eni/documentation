@@ -5,7 +5,7 @@ import starlight from '@astrojs/starlight';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://tciles-eni.github.io',
-	// base: '/documentation',
+	base: '/documentation',
 	integrations: [
 		starlight({
 			title: 'Thomas CILES',
