@@ -6,14 +6,16 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			title: 'Thomas CILES',
+			social: [
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/tciles-eni' }
+			],
 			sidebar: [
 				{
-					label: 'Guides',
+					label: 'Cours',
 					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
+						{ label: 'Analyse et conception', slug: 'cours/analyse_et_conception' },
+						{ label: 'Angular', slug: 'cours/angular' },
 					],
 				},
 				{
