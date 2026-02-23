@@ -34,3 +34,7 @@ Supervision logiciel
 - Définir les pénalités et retard
 - Clauses de confidentialité
 
+**4 - Qu'est ce que le diagramme de cas d'utilisation ?**
+Un diagramme UML
+Diagramme qui représente les fonctionnalités d'un point de vue utilisateur. Acteurs / Systèmes / Cas d'utilisation.
+
