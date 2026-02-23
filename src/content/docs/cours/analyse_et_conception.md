@@ -38,3 +38,8 @@ Supervision logiciel
 Un diagramme UML
 Diagramme qui représente les fonctionnalités d'un point de vue utilisateur. Acteurs / Systèmes / Cas d'utilisation.
 
+**5 - Qu'est ce que l'analyse des données ?**
+Étudier les données : 
+- Schéma conceptuel : MCD, Règle métier 
+- Logique
+- Physique
